@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RailBird · Call your shot.</title>
+<meta name="description" content="Live markets on pool and snooker matches. Back a player before the break, trade every frame, and settle on Solana.">
+<meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RailBird · Call your shot.">
+<meta property="og:description" content="Watch from the rail. Trade every frame. Live markets on pool and snooker, settled on Solana.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Geist;src:url(fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:Caveat;src:url(fonts/caveat-600.woff2) format("woff2");font-weight:600;font-display:swap}:root{--cue:#fafaf7;--cue-raised:#f1f0eb;--line:#e2e1db;--edge:#85847d;--ink:#121211;--ink-2:#4a4944;--ink-3:#686761;--on-ink:#fafaf7;--up:#047857;--up-soft:#e4f2eb;--down:#b42b20;--down-soft:#fae7e3;--ring:#e7e6e0;--shadow:0 16px 40px -16px rgba(18,18,17,.28);--sans:Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--ease:cubic-bezier(.2,0,0,1);--g:16px;color-scheme:light}.band{--cue:#121211;--cue-raised:#1d1d1b;--line:#2e2e2b;--edge:#6e6d67;--ink:#f4f3ee;--ink-2:#bebdb6;--ink-3:#9b9a93;--on-ink:#121211;--up:#72bd9e;--up-soft:#132a20;--down:#ff7f70;--down-soft:#3a1a16;--ring:#262624;--shadow:0 16px 40px -16px rgba(0,0,0,.7);color-scheme:dark}@media (prefers-color-scheme:dark){:root{--cue:#111110;--cue-raised:#1b1b19;--line:#2c2c29;--edge:#6e6d67;--ink:#f4f3ee;--ink-2:#bebdb6;--ink-3:#9b9a93;--on-ink:#111110;--up:#72bd9e;--up-soft:#132a20;--down:#ff7f70;--down-soft:#3a1a16;--ring:#222220;--shadow:0 16px 40px -16px rgba(0,0,0,.7);color-scheme:dark}.band{--cue:#f4f3ee;--cue-raised:#e9e8e2;--line:#d9d8d1;--edge:#85847d;--ink:#121211;--ink-2:#4a4944;--ink-3:#686761;--on-ink:#f4f3ee;--up:#047857;--up-soft:#e4f2eb;--down:#b42b20;--down-soft:#fae7e3;--ring:#e2e1da;--shadow:0 16px 40px -16px rgba(18,18,17,.28);color-scheme:light}}*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}html,body{overflow-x:clip}body{margin:0;background:var(--cue);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}img,svg{display:block;max-width:100%}p,h1,h2,h3,ul,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit}:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.skip{position:absolute;left:16px;top:-48px;z-index:20;background:var(--ink);color:var(--on-ink);padding:8px 14px;border-radius:999px;font-weight:500;text-decoration:none}.skip:focus{top:12px}/* Frame and rails */.frame{position:relative;max-width:1200px;margin:0 auto;padding-inline:var(--g)}.sec{background:var(--cue);color:var(--ink);border-top:1px solid var(--line)}.sec>.frame{padding-block:48px}@media (min-width:640px){:root{--g:24px}.sec>.frame{padding-block:72px}}@media (min-width:1024px){:root{--g:40px}.frame{border-inline:1px solid var(--line)}.sec>.frame{padding-block:96px}.sec>.frame::before,.sec>.frame::after{content:"";position:absolute;top:-5px;width:9px;height:9px;border-radius:50%;background:var(--cue);border:1px solid var(--edge)}.sec>.frame::before{left:-5px}.sec>.frame::after{right:-5px}}/* Type */.t-display{font-size:clamp(56px,8.6vw,104px);line-height:.92;letter-spacing:-.05em;font-weight:600}.t-h1{font-size:clamp(40px,5.4vw,64px);line-height:1;letter-spacing:-.042em;font-weight:600;text-wrap:balance}.t-h2{font-size:clamp(28px,3vw,36px);line-height:1.08;letter-spacing:-.03em;font-weight:600}.t-h3{font-size:22px;line-height:1.25;letter-spacing:-.015em;font-weight:600}.lead{font-size:18px;line-height:1.55;color:var(--ink-2);max-width:40ch;text-wrap:pretty}.body{color:var(--ink-2);text-wrap:pretty}.small{font-size:13px;line-height:1.45;color:var(--ink-3)}.mono{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums}.kick{font-size:15px;line-height:1.2;font-weight:500;color:var(--ink-3)}/* Section head: the point, big, then one short paragraph */.head{display:grid;gap:16px;margin-bottom:40px}@media (min-width:900px){.head{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:end;margin-bottom:64px}.head>h2{grid-column:1/span 8}.head>p{grid-column:9/span 4;padding-bottom:6px}}/* Buttons */.rb-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1.5px solid transparent;font:500 15px/1 var(--sans);letter-spacing:-.005em;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .16s var(--ease),color .16s var(--ease),transform .16s var(--ease)}.rb-btn-sm{height:32px;padding:0 12px;font-size:14px}.rb-btn-md{height:40px;padding:0 16px}.rb-btn-lg{height:52px;padding:0 24px;font-size:16px}.rb-btn-primary{background:var(--ink);color:var(--on-ink)}.rb-btn-primary:hover{background:var(--ink-2)}.rb-btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}.rb-btn-secondary:hover{background:var(--ink);color:var(--on-ink)}.rb-btn-quiet{background:transparent;color:var(--ink)}.rb-btn-quiet:hover{background:var(--cue-raised)}.rb-btn:active{transform:scale(.97)}.rb-btn-arrow{padding-right:6px}.rb-btn-ball{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:999px;background:var(--on-ink);color:var(--ink);transition:transform .24s var(--ease)}.rb-btn:hover .rb-btn-ball{transform:rotate(-45deg)}.ctas{display:flex;flex-wrap:wrap;gap:12px}/* Tags */.rb-tag{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px 0 8px;border-radius:999px;border:1px solid var(--line);font:500 13px/1 var(--sans);color:var(--ink-2);white-space:nowrap;background:var(--cue)}.rb-tag i{width:8px;height:8px;border-radius:50%;background:var(--ink-3);flex:none}.rb-tag-verified{color:var(--ink)}.rb-tag-verified i{background:var(--ink)}.rb-tag-community i,.rb-tag-practice i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink-2)}.rb-tag-live{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}.rb-tag-live i{background:var(--on-ink);animation:pulse 1.6s var(--ease) infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--on-ink) 70%,transparent)}100%{box-shadow:0 0 0 6px transparent}}/* Nav */.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--cue) 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.nav .frame{display:flex;align-items:center;gap:24px;height:64px}.logo{display:block;color:var(--ink)}.logo svg{height:22px;width:116px}.nav ul{display:none;gap:4px;margin-left:auto}.nav ul a{display:inline-flex;align-items:center;height:36px;padding:0 12px;border-radius:999px;font:500 15px/1 var(--sans);text-decoration:none;color:var(--ink-2)}.nav ul a:hover{background:var(--cue-raised);color:var(--ink)}.nav .rb-btn{margin-left:auto}@media (min-width:880px){.nav ul{display:flex}.nav ul+.rb-btn{margin-left:0}}/* Hero */.hero{border-top:0;overflow:clip}.hero>.frame{padding-block:48px 0}.hero-grid{display:grid;gap:56px;align-items:center}.hero-copy{display:grid;gap:24px;justify-items:start}.hero-copy .lead{font-size:clamp(18px,1.6vw,20px)}.hero-copy .ctas{margin-top:8px}.risk{display:flex;gap:8px;align-items:flex-start;max-width:46ch}.risk::before{content:"";flex:none;width:8px;height:8px;margin-top:5px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink-3)}.hero-art{position:relative;display:grid;place-items:center;padding:40px 0 56px}.hero-art .ring{position:absolute;left:50%;top:50%;width:600px;height:600px;max-width:none;transform:translate(-50%,-50%);color:var(--ring);pointer-events:none}.hero-card{position:relative;width:100%;max-width:420px;box-shadow:var(--shadow)}.chalk-note{position:absolute;display:flex;align-items:flex-end;gap:2px;color:var(--ink-2);font:600 26px/1.1 Caveat,"Segoe Print","Bradley Hand",cursive;pointer-events:none}.chalk-note span{transform:rotate(-4deg);white-space:nowrap}.chalk-note svg{flex:none;max-width:none;margin-bottom:-14px}.hero-art .chalk-note{display:none;right:calc(50% + 160px);bottom:calc(50% + 84px)}@media (min-width:1024px){.hero-art .chalk-note{display:flex}}.proof{display:grid;gap:0;margin-top:56px;border-top:1px solid var(--line)}.proof li{display:flex;gap:12px;align-items:center;padding:18px 0;font:500 15px/1.3 var(--sans);color:var(--ink-2);border-bottom:1px solid var(--line)}.proof li:last-child{border-bottom:0}.proof b{font-weight:500;color:var(--ink)}.dotball{flex:none;width:14px;height:14px;border-radius:50%;background:var(--ink)}.dotball.o{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}@media (min-width:1024px){.hero>.frame{padding-top:72px}.hero-grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}.hero-copy{grid-column:1/span 7}.hero-art{grid-column:8/span 5;padding:56px 0 64px}.proof{grid-template-columns:repeat(3,1fr);margin-top:72px}.proof li{border-bottom:0;padding:22px 24px;border-left:1px solid var(--line)}.proof li:first-child{border-left:0;padding-left:0}}/* Match card */.rb-mc{display:grid;gap:16px;padding:24px;border:1px solid var(--line);border-radius:24px;background:var(--cue);text-align:left}.rb-mc-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rb-mc-title{font:500 15px/1.2 var(--sans)}.rb-mc-dim{color:var(--ink-3);font-weight:400}.rb-mc-tags{display:flex;gap:8px}.rb-mc-side{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px}.ball{display:inline-grid;place-items:center;flex:none;border-radius:50%;font-weight:500;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}.ball-40{width:40px;height:40px;font-size:16px}.ball-solid{background:var(--ink);color:var(--on-ink)}.ball-open{box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink)}.ball span{display:block;transform:rotate(-8deg)}.ball-open span{transform:rotate(10deg)}.rb-mc-who{display:grid;min-width:0}.rb-mc-name{font:600 20px/1.2 var(--sans);letter-spacing:-.015em}.rb-mc-note{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--ink-3)}.mv{display:inline-flex;align-items:center;gap:4px;font:500 13px/1.45 var(--mono);white-space:nowrap}.mv svg{width:8px;height:8px;fill:currentColor}.mv-up{color:var(--up)}.mv-down{color:var(--down)}.rb-ft{display:grid;gap:8px}.rb-ft-row{display:grid;grid-template-columns:52px max-content max-content;align-items:center;gap:12px}.rb-ft-name{font:500 13px/1 var(--sans);color:var(--ink-2)}.rb-ft-balls{display:flex;gap:6px}.rb-ft-balls i{width:14px;height:14px;border-radius:50%;border:1.5px dotted var(--edge)}.rb-ft-balls i.w{background:var(--ink);border:0}.rb-ft-score{font:500 14px/1 var(--mono);min-width:2ch;text-align:right}.rb-mc-foot{display:flex;align-items:center;gap:8px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3);flex-wrap:wrap}/* Stats */.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}.stat{display:grid;gap:8px;align-content:start;padding:20px 0 24px;border-bottom:1px solid var(--line)}.stat:nth-child(odd){padding-right:16px}.stat:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}.stat-n{font-size:clamp(40px,5.4vw,72px);line-height:.95;letter-spacing:-.05em;font-weight:600;font-variant-numeric:tabular-nums}.stat-l{font:500 15px/1.35 var(--sans);color:var(--ink);max-width:22ch}.stat .small{margin-top:4px}@media (min-width:640px){.stat-l{font-size:16px}.stat:nth-child(odd){padding-right:24px}.stat:nth-child(even){padding-left:24px}}@media (min-width:1024px){.stats{grid-template-columns:repeat(4,1fr)}.stat{border-bottom:0;padding:28px 24px 8px;border-left:1px solid var(--line)}.stat:nth-child(n){padding-left:24px;padding-right:24px}.stat:first-child{border-left:0;padding-left:0}}/* Steps */.cards{display:grid;gap:16px}@media (min-width:900px){.cards{grid-template-columns:repeat(3,1fr);gap:24px}}.card{display:grid;align-content:start;gap:12px;padding:24px;border:1px solid var(--line);border-radius:24px;background:var(--cue)}.card .il{width:100%;height:auto;margin:-4px 0 12px;border-radius:12px;background:var(--cue-raised)}.step{display:flex;align-items:center;gap:10px}.step .ball{width:28px;height:28px;font-size:13px}.il-rail{stroke:var(--ink);stroke-width:4;stroke-linecap:round}.il-rail-ghost{stroke:var(--line)}.il-solid{fill:var(--ink)}.il-open{fill:none;stroke:var(--ink);stroke-width:1.5}.il-dot{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:.1 4.6;stroke-linecap:round}.il-shot{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:.1 9;stroke-linecap:round;stroke-linejoin:round}.il-spot{fill:var(--cue-raised)}.il-n,.il-n-on,.il-score{font-family:var(--sans);font-weight:500;letter-spacing:-.03em}.il-n{fill:var(--ink)}.il-n-on{fill:var(--on-ink)}.il-score{fill:var(--ink-2);font-family:var(--mono);font-size:15px}/* Black band */.band{border-top-color:var(--cue)}.band .head{margin-bottom:48px}.chart-wrap{border-top:1px solid var(--line);padding-top:32px}.chart-cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-bottom:20px}.chart{width:100%;height:auto;overflow:visible}.chart-small{display:none}@media (max-width:759px){.chart-wide{display:none}.chart-small{display:block}}.ch-grid{stroke:var(--line);stroke-width:1}.ch-mid{stroke:var(--edge);stroke-width:1;stroke-dasharray:2 6}.ch-axis{fill:var(--ink-3);font:500 12px var(--mono)}.ch-note{fill:var(--ink-2);font:500 13px var(--mono)}.ch-line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}.ch-a{fill:var(--ink)}.ch-b{fill:var(--cue);stroke:var(--ink);stroke-width:1.5}.ch-start{fill:var(--cue);stroke:var(--ink-3);stroke-width:1.5}.legend{display:flex;gap:16px;flex-wrap:wrap}.legend span{display:inline-flex;align-items:center;gap:8px}.legend i{width:10px;height:10px;border-radius:50%;background:var(--ink)}.legend i.o{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}.facts{display:grid;gap:24px;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}.facts h3{margin-bottom:6px}@media (min-width:900px){.facts{grid-template-columns:repeat(3,1fr);gap:24px}}/* Resolver */.tagrow{display:flex}.card .t-h3{margin-top:12px}/* Halls */.halls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 16px}@media (min-width:900px){.halls{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}.hall{display:grid;gap:6px;justify-items:start}.hall .pb{width:100%;max-width:240px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--cue-raised);margin-bottom:14px}.pb img{width:100%;height:100%;object-fit:cover}.hall .pb-words{display:grid;place-items:center;background:var(--ink);color:var(--on-ink);text-align:center;padding:18%;font:500 clamp(14px,1.5vw,17px)/1.25 var(--sans);letter-spacing:-.01em}.hall .small{font-family:var(--mono);font-weight:500;letter-spacing:.01em}@media (max-width:899px){.hall .t-h3{font-size:18px}}/* Safety */.risks{display:grid;border-top:1px solid var(--ink)}.risk-i{display:grid;gap:8px;align-content:start;padding:24px 0;border-bottom:1px solid var(--line)}.risk-i .ball{width:32px;height:32px;font-size:14px;margin-bottom:8px}@media (min-width:640px){.risks{grid-template-columns:repeat(2,1fr)}.risk-i:nth-child(odd){padding-right:24px}.risk-i:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}}@media (min-width:1024px){.risks{grid-template-columns:repeat(4,1fr)}.risk-i{border-bottom:0;padding:28px 24px 8px;border-left:1px solid var(--line)}.risk-i:nth-child(n){padding-left:24px;padding-right:24px}.risk-i:first-child{border-left:0;padding-left:0}}/* Make the post */.post-grid{display:grid;gap:40px;align-items:center}.post-copy{display:grid;gap:20px;justify-items:start}.post-copy .t-h1{margin-top:4px}.posters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.posters img{width:100%;height:auto;aspect-ratio:4/5;border-radius:10px;background:var(--cue-raised);outline:1px solid var(--line);outline-offset:-1px}.posters img:nth-child(2){transform:translateY(-24px)}@media (min-width:1024px){.post-grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}.post-copy{grid-column:1/span 5}.posters{grid-column:7/span 6;gap:16px}}/* Close */.close{overflow:hidden}.close-grid{display:grid;gap:40px;align-items:center}.close-copy{display:grid;gap:24px;justify-items:start;position:relative;z-index:1}.close .pb{width:min(72%,440px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--cue-raised);justify-self:center}.close .shot{position:absolute;inset:0;pointer-events:none;color:var(--line)}@media (min-width:1024px){.close-grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}.close-copy{grid-column:1/span 7}.close .pb{grid-column:8/span 5;justify-self:end}}/* Footer */.foot{border-top:1px solid var(--line)}.foot>.frame{padding-block:48px 32px;display:grid;gap:32px}.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}.foot ul{display:flex;flex-wrap:wrap;gap:4px 20px}.foot ul a{font:500 15px/1.2 var(--sans);text-decoration:none;color:var(--ink-2)}.foot ul a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}.legal{max-width:80ch}.bigmark{width:100%;height:auto;color:var(--ink);margin-top:24px}/* Toast */.toast{position:fixed;left:50%;bottom:24px;z-index:30;transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink);color:var(--on-ink);border-radius:999px;padding:12px 20px;font:500 15px/1.2 var(--sans);box-shadow:var(--shadow);transition:opacity .24s var(--ease),transform .24s var(--ease);max-width:calc(100% - 32px);text-align:center}.toast.on{opacity:1;transform:translate(-50%,0)}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="lockup" viewBox="0 -76.00 412.51 78.00"><g fill="currentColor"><path d="M19.83 -54.17a19.83 19.83 0 1 0 39.66 0a19.83 19.83 0 1 0 -39.66 0ZM0.00 -19.83a19.83 19.83 0 1 0 39.66 0a19.83 19.83 0 1 0 -39.66 0ZM39.66 -19.83a19.83 19.83 0 1 0 39.66 0a19.83 19.83 0 1 0 -39.66 0Z"/><path d="M110.31 0V-53.4H122.31L122.81 -38.6L121.71 -38.8Q122.91 -46.5 126.26 -49.95Q129.61 -53.4 135.41 -53.4H140.31V-42.4H135.31Q131.21 -42.4 128.51 -41.2Q125.81 -40 124.46 -37.45Q123.11 -34.9 123.11 -30.8V0Z M159.11 1.2Q150.71 1.2 145.61 -2.65Q140.51 -6.5 140.51 -13.4Q140.51 -20.3 144.81 -24.2Q149.11 -28.1 157.91 -29.8L175.61 -33.3Q175.61 -39 173.01 -41.85Q170.41 -44.7 165.31 -44.7Q160.71 -44.7 158.06 -42.55Q155.41 -40.4 154.41 -36.4L141.41 -37Q143.01 -45.5 149.21 -50.05Q155.41 -54.6 165.31 -54.6Q176.71 -54.6 182.56 -48.85Q188.41 -43.1 188.41 -32.4V-13Q188.41 -10.9 189.16 -10.1Q189.91 -9.3 191.41 -9.3H193.11V0Q192.51 0.2 191.16 0.3Q189.81 0.4 188.41 0.4Q185.11 0.4 182.51 -0.65Q179.91 -1.7 178.51 -4.35Q177.11 -7 177.11 -11.6L178.21 -10.8Q177.41 -7.3 174.76 -4.55Q172.11 -1.8 168.11 -0.3Q164.11 1.2 159.11 1.2ZM161.71 -8.1Q166.01 -8.1 169.11 -9.8Q172.21 -11.5 173.91 -14.5Q175.61 -17.5 175.61 -21.6V-24.6L161.81 -21.8Q157.51 -20.9 155.66 -19.15Q153.81 -17.4 153.81 -14.6Q153.81 -11.5 155.86 -9.8Q157.91 -8.1 161.71 -8.1Z M196.81 0V-53.4H209.61V0ZM196.61 -60.5V-71.9H209.91V-60.5Z M231.81 0Q226.01 0 222.51 -3Q219.01 -6 219.01 -12.6V-71H231.81V-13.9Q231.81 -11.9 232.86 -10.9Q233.91 -9.9 235.81 -9.9H239.71V0Z M272.61 1.2Q267.01 1.2 262.86 -1.2Q258.71 -3.6 256.41 -7.9L256.11 0H243.91V-71H256.71V-45.8Q258.91 -49.5 263.01 -52.05Q267.11 -54.6 272.61 -54.6Q279.51 -54.6 284.56 -51.15Q289.61 -47.7 292.36 -41.45Q295.11 -35.2 295.11 -26.7Q295.11 -18.2 292.36 -11.95Q289.61 -5.7 284.56 -2.25Q279.51 1.2 272.61 1.2ZM269.71 -9.2Q275.21 -9.2 278.51 -13.85Q281.81 -18.5 281.81 -26.7Q281.81 -35 278.56 -39.6Q275.31 -44.2 269.81 -44.2Q265.71 -44.2 262.76 -42.15Q259.81 -40.1 258.26 -36.2Q256.71 -32.3 256.71 -26.7Q256.71 -21.3 258.26 -17.35Q259.81 -13.4 262.71 -11.3Q265.61 -9.2 269.71 -9.2Z M301.01 0V-53.4H313.81V0ZM300.81 -60.5V-71.9H314.11V-60.5Z M324.51 0V-53.4H336.51L337.01 -38.6L335.91 -38.8Q337.11 -46.5 340.46 -49.95Q343.81 -53.4 349.61 -53.4H354.51V-42.4H349.51Q345.41 -42.4 342.71 -41.2Q340.01 -40 338.66 -37.45Q337.31 -34.9 337.31 -30.8V0Z M376.41 1.2Q369.61 1.2 364.66 -2.2Q359.71 -5.6 357.01 -11.9Q354.31 -18.2 354.31 -26.7Q354.31 -35.2 357.01 -41.5Q359.71 -47.8 364.71 -51.2Q369.71 -54.6 376.41 -54.6Q382.01 -54.6 386.26 -52.3Q390.51 -50 392.71 -45.8V-71H405.51V0H393.31L393.01 -7.9Q390.81 -3.6 386.41 -1.2Q382.01 1.2 376.41 1.2ZM380.31 -9.2Q384.31 -9.2 387.06 -11.2Q389.81 -13.2 391.26 -17.15Q392.71 -21.1 392.71 -26.7Q392.71 -32.4 391.26 -36.3Q389.81 -40.2 387.06 -42.2Q384.31 -44.2 380.31 -44.2Q374.51 -44.2 371.06 -39.55Q367.61 -34.9 367.61 -26.7Q367.61 -18.7 371.06 -13.95Q374.51 -9.2 380.31 -9.2Z"/></g></symbol><symbol id="ring" viewBox="0 0 800 800"><g fill="currentColor"><circle cx="246.3" cy="707.2" r="5"/><circle cx="551.1" cy="85.5" r="5"/><circle cx="168.9" cy="659.9" r="5"/><circle cx="688.9" cy="573.2" r="7"/><circle cx="711.5" cy="546.3" r="10"/><circle cx="89.2" cy="264.5" r="6"/><circle cx="178.4" cy="162.2" r="8"/><circle cx="139.4" cy="597.8" r="6"/><circle cx="723.9" cy="497.6" r="6"/><circle cx="90.7" cy="319.2" r="8"/><circle cx="280" cy="711.8" r="8"/><circle cx="110.8" cy="261.2" r="6"/><circle cx="174.3" cy="633.2" r="5"/><circle cx="159.3" cy="176.8" r="7"/><circle cx="265.5" cy="112.4" r="8"/><circle cx="698" cy="244.5" r="7"/><circle cx="296.4" cy="720.5" r="6"/><circle cx="666.6" cy="550.6" r="7"/><circle cx="56" cy="345.1" r="7"/><circle cx="158.5" cy="202.9" r="5"/><circle cx="626" cy="607.1" r="6"/><circle cx="713.5" cy="260.3" r="7"/><circle cx="707.1" cy="477.2" r="8"/><circle cx="474.5" cy="102.9" r="10"/><circle cx="274.2" cy="697.2" r="8"/><circle cx="490" cy="103.6" r="5"/><circle cx="585.9" cy="106.9" r="9"/><circle cx="697.2" cy="528.6" r="9"/><circle cx="310.1" cy="114.2" r="10"/><circle cx="127" cy="497" r="9"/><circle cx="152.6" cy="615.9" r="7"/><circle cx="198.8" cy="657.8" r="8"/><circle cx="663.5" cy="638.6" r="6"/><circle cx="375.2" cy="61" r="7"/><circle cx="141" cy="611.7" r="7"/><circle cx="134.9" cy="588.5" r="7"/><circle cx="655.3" cy="170.3" r="7"/><circle cx="318.6" cy="110.2" r="7"/><circle cx="268.1" cy="106.8" r="5"/><circle cx="551.1" cy="702.2" r="6"/><circle cx="204.2" cy="97.8" r="6"/><circle cx="373.4" cy="731.2" r="5"/><circle cx="588.1" cy="644.6" r="7"/><circle cx="711.2" cy="305.5" r="9"/><circle cx="623.1" cy="127.5" r="9"/><circle cx="704.4" cy="507.4" r="10"/><circle cx="465.5" cy="56" r="7"/><circle cx="151.7" cy="585.1" r="7"/><circle cx="659.6" cy="597.5" r="5"/><circle cx="724.2" cy="368.7" r="7"/><circle cx="571.3" cy="678.8" r="5"/><circle cx="94.6" cy="263.7" r="8"/><circle cx="663.3" cy="595" r="10"/><circle cx="486.9" cy="721.2" r="7"/><circle cx="596.3" cy="665" r="7"/><circle cx="59.8" cy="455.8" r="5"/><circle cx="602.6" cy="117.2" r="7"/><circle cx="275.3" cy="704.7" r="6"/><circle cx="658.8" cy="593.5" r="10"/><circle cx="278.8" cy="81.8" r="8"/><circle cx="745" cy="450.4" r="6"/><circle cx="280.8" cy="98.7" r="5"/><circle cx="416.5" cy="77.3" r="5"/><circle cx="283.3" cy="68" r="7"/><circle cx="59.7" cy="360.5" r="6"/><circle cx="84.9" cy="334.6" r="10"/><circle cx="84.5" cy="394.7" r="10"/><circle cx="711.9" cy="370.4" r="10"/><circle cx="511.9" cy="711.6" r="10"/><circle cx="450.4" cy="742.5" r="8"/><circle cx="76.1" cy="414.7" r="10"/><circle cx="348.2" cy="677.2" r="7"/><circle cx="510.4" cy="698.6" r="10"/><circle cx="696.2" cy="276.3" r="7"/><circle cx="709.7" cy="310" r="6"/><circle cx="67.5" cy="463.3" r="7"/><circle cx="486.4" cy="693.1" r="10"/><circle cx="705.8" cy="403.7" r="9"/><circle cx="226.7" cy="658.4" r="5"/><circle cx="658.3" cy="235.5" r="10"/><circle cx="318.4" cy="69.4" r="7"/><circle cx="488.1" cy="49" r="7"/><circle cx="702.8" cy="583.6" r="7"/><circle cx="138.3" cy="586.7" r="5"/><circle cx="347.3" cy="70.2" r="6"/><circle cx="116.1" cy="217.8" r="7"/><circle cx="521" cy="73.5" r="7"/><circle cx="205.3" cy="104.6" r="7"/><circle cx="582.1" cy="671.4" r="10"/><circle cx="723.5" cy="340.2" r="9"/><circle cx="663.5" cy="598.6" r="10"/><circle cx="509.2" cy="702.1" r="10"/><circle cx="479.9" cy="720" r="6"/><circle cx="429.5" cy="57.9" r="7"/><circle cx="381" cy="722" r="9"/><circle cx="197.2" cy="665.6" r="7"/><circle cx="223.5" cy="112.1" r="10"/><circle cx="671.5" cy="245.6" r="8"/><circle cx="632.3" cy="649.7" r="10"/><circle cx="78.6" cy="527" r="6"/><circle cx="142.7" cy="191" r="6"/><circle cx="83.4" cy="453.2" r="9"/><circle cx="656.4" cy="641.8" r="8"/><circle cx="81.2" cy="284.2" r="10"/><circle cx="455.3" cy="70.6" r="6"/><circle cx="345.1" cy="721.7" r="10"/><circle cx="666.7" cy="588.1" r="5"/><circle cx="89.7" cy="515.6" r="8"/><circle cx="717.1" cy="346.4" r="7"/><circle cx="91" cy="495.4" r="8"/><circle cx="512.1" cy="102.5" r="8"/><circle cx="635.2" cy="169.3" r="7"/><circle cx="699.4" cy="242.2" r="7"/><circle cx="610.5" cy="645.3" r="5"/><circle cx="150.1" cy="600.5" r="7"/><circle cx="715.4" cy="556" r="9"/><circle cx="286.1" cy="730.9" r="9"/><circle cx="183.3" cy="126.1" r="7"/><circle cx="624.9" cy="682.4" r="6"/><circle cx="393.7" cy="98.2" r="5"/><circle cx="174" cy="568" r="10"/><circle cx="454.9" cy="729.3" r="9"/><circle cx="113.2" cy="531.6" r="6"/><circle cx="196" cy="657.6" r="5"/><circle cx="339" cy="55.2" r="7"/><circle cx="303.5" cy="81.8" r="7"/><circle cx="245" cy="675.8" r="5"/><circle cx="640.2" cy="606.1" r="10"/><circle cx="445" cy="731.7" r="7"/><circle cx="715.3" cy="480.1" r="10"/><circle cx="538" cy="700.9" r="10"/><circle cx="655.1" cy="241.3" r="10"/><circle cx="695.6" cy="295.7" r="8"/><circle cx="91.9" cy="253.6" r="9"/><circle cx="248.8" cy="687.5" r="6"/><circle cx="80.5" cy="562" r="5"/><circle cx="360" cy="734.5" r="7"/><circle cx="686" cy="566.1" r="10"/><circle cx="456.8" cy="724.3" r="5"/><circle cx="220.4" cy="686.4" r="8"/><circle cx="96.4" cy="572.5" r="5"/><circle cx="85.9" cy="346.4" r="6"/><circle cx="716.7" cy="270.3" r="6"/><circle cx="497.8" cy="712.7" r="7"/><circle cx="179.5" cy="169" r="7"/><circle cx="72.1" cy="399.8" r="6"/><circle cx="355.4" cy="744.2" r="5"/><circle cx="680" cy="427.1" r="9"/><circle cx="51.2" cy="387.6" r="6"/><circle cx="700.1" cy="269.3" r="5"/><circle cx="243.8" cy="159.6" r="6"/><circle cx="106.4" cy="409.2" r="5"/><circle cx="668.9" cy="349.2" r="4"/><circle cx="673.4" cy="369.7" r="6"/><circle cx="364.6" cy="135" r="5"/><circle cx="691.9" cy="366.6" r="4"/><circle cx="662" cy="524.7" r="5"/><circle cx="160.5" cy="511.3" r="6"/><circle cx="560.1" cy="152.1" r="6"/><circle cx="680" cy="348.3" r="6"/><circle cx="325.3" cy="669.3" r="4"/><circle cx="368.7" cy="660.3" r="5"/><circle cx="690.4" cy="328.9" r="6"/><circle cx="282.6" cy="635.7" r="5"/><circle cx="453.9" cy="663.5" r="5"/><circle cx="193.9" cy="589.6" r="6"/><circle cx="248.9" cy="174.5" r="4"/><circle cx="646.6" cy="558.3" r="4"/></g></symbol></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+<div class="frame">
+<a class="logo" href="#top" aria-label="RailBird home"><svg viewBox="0 0 412.51 78" role="img" aria-label="RailBird"><use href="#lockup"/></svg></a>
+<nav aria-label="Main"><ul>
+<li><a href="#how">How it works</a></li>
+<li><a href="#resolver">Settlement</a></li>
+<li><a href="#halls">Halls</a></li>
+<li><a href="#safety">Safety</a></li>
+</ul></nav>
+<a class="rb-btn rb-btn-secondary rb-btn-md" href="#start" data-link="app">Open the app</a>
+</div>
+</header>
+<main id="main">
+<section class="sec hero" id="top">
+<div class="frame">
+<div class="hero-grid">
+<div class="hero-copy">
+<h1 class="t-display">Call your<br>shot.</h1>
+<p class="lead">Live markets on pool and snooker matches. Back a player before the break, trade every frame, and settle on Solana.</p>
+<div class="ctas">
+<a class="rb-btn rb-btn-primary rb-btn-lg rb-btn-arrow" href="#start" data-link="app">Try Practice Mode <span class="rb-btn-ball" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="rb-btn rb-btn-secondary rb-btn-lg" href="#how">How a rail works</a>
+</div>
+<p class="small risk">Practice Mode is free play money. Live Mode uses real USDC with capped stakes, and the contracts are unaudited. 18+.</p>
+</div>
+<div class="hero-art">
+<svg class="ring" viewBox="0 0 800 800" aria-hidden="true"><use href="#ring"/></svg>
+<article class="rb-mc hero-card" aria-label="Example rail. Blackball, race to 7, live in Practice Mode. Ade 69 percent, Tunde 31 percent, Ade leads 5 frames to 4.">
+<header class="rb-mc-head">
+<span class="rb-mc-title">Blackball<span class="rb-mc-dim"> · Race to 7</span></span>
+<span class="rb-mc-tags"><span class="rb-tag rb-tag-live"><i></i>Live</span><span class="rb-tag rb-tag-practice"><i></i>Practice</span></span>
+</header>
+<div class="rb-mc-side">
+<span class="ball ball-40 ball-solid" aria-hidden="true"><span>69</span></span>
+<div class="rb-mc-who"><span class="rb-mc-name">Ade</span><span class="rb-mc-note"><span class="mono">$0.69</span><span class="mv mv-down" aria-label="down 12 points"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M0 1h8L4 7.5z"/></svg>−12</span></span></div>
+<a class="rb-btn rb-btn-secondary rb-btn-sm" href="#start" data-link="app">Back Ade</a>
+</div>
+<div class="rb-mc-side">
+<span class="ball ball-40 ball-open" aria-hidden="true"><span>31</span></span>
+<div class="rb-mc-who"><span class="rb-mc-name">Tunde</span><span class="rb-mc-note"><span class="mono">$0.31</span><span class="mv mv-up" aria-label="up 12 points"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M0 7h8L4 .5z"/></svg>+12</span></span></div>
+<a class="rb-btn rb-btn-secondary rb-btn-sm" href="#start" data-link="app">Back Tunde</a>
+</div>
+<div class="rb-ft" aria-hidden="true">
+<div class="rb-ft-row"><span class="rb-ft-name">Ade</span><span class="rb-ft-balls"><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i></i><i></i></span><b class="rb-ft-score">5</b></div>
+<div class="rb-ft-row"><span class="rb-ft-name">Tunde</span><span class="rb-ft-balls"><i class="w"></i><i class="w"></i><i class="w"></i><i class="w"></i><i></i><i></i><i></i></span><b class="rb-ft-score">4</b></div>
+</div>
+<footer class="rb-mc-foot"><span class="rb-tag rb-tag-verified"><i></i>Verified rail</span><span>Resolver: Chidi, hall referee</span></footer>
+</article>
+<p class="chalk-note" aria-hidden="true"><span>every frame moves it</span><svg viewBox="0 0 66 38" width="66" height="38" aria-hidden="true"><path d="M4 6c14 2 30 10 44 26M48 32l-1-11M48 32l-11-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+</div>
+</div>
+<ul class="proof">
+<li><span class="dotball"></span><span><b>Settles on Solana.</b> Stakes sit in on-chain escrow.</span></li>
+<li><span class="dotball o"></span><span><b>Priced by pm-AMM.</b> Built for scores that drift.</span></li>
+<li><span class="dotball"></span><span><b>No house.</b> RailBird never takes the other side.</span></li>
+</ul>
+</div>
+</section>
+<section class="sec" id="scale" aria-labelledby="scale-h">
+<div class="frame">
+<div class="head">
+<h2 class="t-h1" id="scale-h">Hundreds of millions play. Almost nobody can back a side.</h2>
+<p class="body">Sportsbooks price a few televised finals. Every other match, from league night to the money table, runs on cash and a handshake.</p>
+</div>
+<ul class="stats">
+<li class="stat"><span class="stat-n">500M+</span><span class="stat-l">Global reach of snooker broadcasts</span><span class="small">Source: World Snooker Tour, BBC</span></li>
+<li class="stat"><span class="stat-n">135</span><span class="stat-l">National federations on five continents</span><span class="small">Source: WCBS</span></li>
+<li class="stat"><span class="stat-n">250K+</span><span class="stat-l">Players every week in one US league</span><span class="small">Source: APA</span></li>
+<li class="stat"><span class="stat-n">210M+</span><span class="stat-l">People who play cue sports in China</span><span class="small">Source: iiMedia Research</span></li>
+</ul>
+</div>
+</section>
+<section class="sec" id="how" aria-labelledby="how-h">
+<div class="frame">
+<div class="head">
+<h2 class="t-h1" id="how-h">From the break to the last ball.</h2>
+<p class="body">One rail follows one match. The rules run on-chain, and so does the money.</p>
+</div>
+<ol class="cards" style="list-style:none;padding:0;margin:0">
+<li class="card">
+<svg viewBox="0 0 320 180" class="il" aria-hidden="true"><line x1="24" y1="153" x2="296" y2="153" class="il-rail"/><circle cx="124.3" cy="104" r="46" class="il-solid"/><text x="124.3" y="104" class="il-n-on" font-size="36.8" text-anchor="middle" dominant-baseline="central" transform="rotate(-6 124.3 104)">62</text><circle cx="205.7" cy="114" r="35.3" class="il-open"/><text x="205.7" y="114" class="il-n" font-size="28.8" text-anchor="middle" dominant-baseline="central" transform="rotate(10 205.7 114)">38</text></svg>
+<p class="step kick"><span class="ball ball-open"><span>1</span></span>Before the break</p>
+<h3 class="t-h3">Back a side</h3>
+<p class="body">Opening Stakes set the first price, and part of every stake seeds live trading. Stakes close at the break.</p>
+</li>
+<li class="card">
+<svg viewBox="0 0 320 180" class="il" aria-hidden="true"><circle cx="64" cy="70" r="11" class="il-solid"/><circle cx="96" cy="70" r="11" class="il-solid"/><circle cx="128" cy="70" r="11" class="il-solid"/><circle cx="160" cy="70" r="11" class="il-solid"/><circle cx="192" cy="70" r="11" class="il-solid"/><circle cx="224" cy="70" r="10.25" class="il-dot"/><circle cx="256" cy="70" r="10.25" class="il-dot"/><circle cx="64" cy="110" r="11" class="il-solid"/><circle cx="96" cy="110" r="11" class="il-solid"/><circle cx="128" cy="110" r="11" class="il-solid"/><circle cx="160" cy="110" r="11" class="il-solid"/><circle cx="192" cy="110" r="10.25" class="il-dot"/><circle cx="224" cy="110" r="10.25" class="il-dot"/><circle cx="256" cy="110" r="10.25" class="il-dot"/><text x="294" y="70" class="il-score" dominant-baseline="central">5</text><text x="294" y="110" class="il-score" dominant-baseline="central">4</text><line x1="24" y1="153" x2="296" y2="153" class="il-rail"/></svg>
+<p class="step kick"><span class="ball ball-open"><span>2</span></span>While the balls roll</p>
+<h3 class="t-h3">Trade every frame</h3>
+<p class="body">Buy or sell Outcome Shares as the match swings. The price moves with every frame, from 5–2 to hill-hill.</p>
+</li>
+<li class="card">
+<svg viewBox="0 0 320 180" class="il" aria-hidden="true"><circle cx="196" cy="92" r="62" class="il-open"/><path d="M44 22 L126 61" class="il-shot"/><circle cx="196" cy="92" r="34" class="il-solid"/><circle cx="196" cy="92" r="16" class="il-spot"/><text x="196" y="92.5" class="il-n" font-size="18" text-anchor="middle" dominant-baseline="central" transform="rotate(-12 196 92.5)">1</text></svg>
+<p class="step kick"><span class="ball ball-open"><span>3</span></span>After the last ball</p>
+<h3 class="t-h3">The Resolver settles</h3>
+<p class="body">The Resolver named on the rail confirms the result. Winners claim straight from escrow.</p>
+</li>
+</ol>
+</div>
+</section>
+<section class="sec band" id="live" aria-labelledby="live-h">
+<div class="frame">
+<div class="head">
+<h2 class="t-h1" id="live-h">Every frame has a price.</h2>
+<p class="body">RailBird prices each rail with pm-AMM, a market maker built for scores that drift. Any match can trade live, with nobody paid to make the market.</p>
+</div>
+<figure class="chart-wrap">
+<figcaption class="chart-cap small">
+<span>Example rail · Blackball · Race to 7 · Ade's chance after each frame</span>
+<span class="legend"><span><i></i>Ade wins the frame</span><span><i class="o"></i>Tunde wins the frame</span></span>
+</figcaption>
+<svg viewBox="0 0 1120 360" class="chart chart-wide" role="img" aria-label="Example rail, Blackball, race to 7. Ade leads 5–2, Tunde wins four frames in a row to lead 6–5, Ade levels at hill-hill and wins 7–6. Ade's chance moves from 50% up to 89%, down to 25%, and settles at 100%."><line x1="64" y1="36" x2="1108" y2="36" class="ch-grid"/><text x="52" y="36" class="ch-axis" text-anchor="end" dominant-baseline="central">100%</text><line x1="64" y1="170" x2="1108" y2="170" class="ch-mid"/><text x="52" y="170" class="ch-axis" text-anchor="end" dominant-baseline="central">50%</text><line x1="64" y1="304" x2="1108" y2="304" class="ch-grid"/><text x="52" y="304" class="ch-axis" text-anchor="end" dominant-baseline="central">0%</text><text x="64" y="336" class="ch-axis">Break</text><text x="1108" y="336" class="ch-axis" text-anchor="end">Last ball</text><polyline class="ch-line" points="64,170 144.3,139.8 224.6,109.5 304.9,137 385.2,104 465.5,74.7 545.8,96.7 626.2,65.3 706.5,86.2 786.8,119.8 867.1,170 947.4,237 1027.7,170 1108,36"/><circle cx="64" cy="170" r="4" class="ch-start"/><circle cx="144.3" cy="139.8" r="7" class="ch-a"/><circle cx="224.6" cy="109.5" r="7" class="ch-a"/><circle cx="304.9" cy="137" r="6.25" class="ch-b"/><circle cx="385.2" cy="104" r="7" class="ch-a"/><circle cx="465.5" cy="74.7" r="7" class="ch-a"/><circle cx="545.8" cy="96.7" r="6.25" class="ch-b"/><circle cx="626.2" cy="65.3" r="7" class="ch-a"/><text x="626.2" y="44.3" class="ch-note" text-anchor="middle" dominant-baseline="central">5–2</text><circle cx="706.5" cy="86.2" r="6.25" class="ch-b"/><circle cx="786.8" cy="119.8" r="6.25" class="ch-b"/><circle cx="867.1" cy="170" r="6.25" class="ch-b"/><circle cx="947.4" cy="237" r="6.25" class="ch-b"/><text x="947.4" y="260" class="ch-note" text-anchor="middle" dominant-baseline="central">5–6</text><circle cx="1027.7" cy="170" r="7" class="ch-a"/><text x="1040.7" y="189" class="ch-note" text-anchor="start" dominant-baseline="central">hill-hill</text><circle cx="1108" cy="36" r="7" class="ch-a"/><text x="1091" y="36" class="ch-note" text-anchor="end" dominant-baseline="central">7–6</text></svg><svg viewBox="0 0 360 280" class="chart chart-small" role="img" aria-label="Example rail, Blackball, race to 7. Ade leads 5–2, Tunde wins four frames in a row to lead 6–5, Ade levels at hill-hill and wins 7–6. Ade's chance moves from 50% up to 89%, down to 25%, and settles at 100%."><line x1="44" y1="36" x2="348" y2="36" class="ch-grid"/><text x="32" y="36" class="ch-axis" text-anchor="end" dominant-baseline="central">100%</text><line x1="44" y1="130" x2="348" y2="130" class="ch-mid"/><text x="32" y="130" class="ch-axis" text-anchor="end" dominant-baseline="central">50%</text><line x1="44" y1="224" x2="348" y2="224" class="ch-grid"/><text x="32" y="224" class="ch-axis" text-anchor="end" dominant-baseline="central">0%</text><text x="44" y="256" class="ch-axis">Break</text><text x="348" y="256" class="ch-axis" text-anchor="end">Last ball</text><polyline class="ch-line" points="44,130 67.4,108.8 90.8,87.6 114.2,106.9 137.5,83.7 160.9,63.2 184.3,78.6 207.7,56.6 231.1,71.2 254.5,94.8 277.8,130 301.2,177 324.6,130 348,36"/><circle cx="44" cy="130" r="4" class="ch-start"/><circle cx="67.4" cy="108.8" r="5" class="ch-a"/><circle cx="90.8" cy="87.6" r="5" class="ch-a"/><circle cx="114.2" cy="106.9" r="4.25" class="ch-b"/><circle cx="137.5" cy="83.7" r="5" class="ch-a"/><circle cx="160.9" cy="63.2" r="5" class="ch-a"/><circle cx="184.3" cy="78.6" r="4.25" class="ch-b"/><circle cx="207.7" cy="56.6" r="5" class="ch-a"/><text x="207.7" y="37.6" class="ch-note" text-anchor="middle" dominant-baseline="central">5–2</text><circle cx="231.1" cy="71.2" r="4.25" class="ch-b"/><circle cx="254.5" cy="94.8" r="4.25" class="ch-b"/><circle cx="277.8" cy="130" r="4.25" class="ch-b"/><circle cx="301.2" cy="177" r="4.25" class="ch-b"/><text x="301.2" y="198" class="ch-note" text-anchor="middle" dominant-baseline="central">5–6</text><circle cx="324.6" cy="130" r="5" class="ch-a"/><text x="335.6" y="147" class="ch-note" text-anchor="start" dominant-baseline="central">hill-hill</text><circle cx="348" cy="36" r="5" class="ch-a"/><text x="333" y="36" class="ch-note" text-anchor="end" dominant-baseline="central">7–6</text></svg>
+</figure>
+<div class="facts">
+<div><h3 class="t-h3">No order book</h3><p class="body">Opening Stakes seed the pool. Nobody has to quote both sides.</p></div>
+<div><h3 class="t-h3">Made for a race</h3><p class="body">A match is a race of frames, and pm-AMM is built to price exactly that.</p></div>
+<div><h3 class="t-h3">Liquidity that tapers</h3><p class="body">Deepest when the match is closest, thinner as the last frame nears, so liquidity risk stays bounded.</p></div>
+</div>
+</div>
+</section>
+<section class="sec" id="resolver" aria-labelledby="res-h">
+<div class="frame">
+<div class="head">
+<h2 class="t-h1" id="res-h">Every rail names who settles it.</h2>
+<p class="body">You see the Resolver before you stake anything. If they go quiet, the stakes go back.</p>
+</div>
+<div class="cards">
+<div class="card"><div class="tagrow"><span class="rb-tag rb-tag-verified"><i></i>Verified rail</span></div><h3 class="t-h3">Checked by RailBird</h3><p class="body">The Resolver is a hall referee, a league scorer or an official result, and RailBird has checked who they are.</p></div>
+<div class="card"><div class="tagrow"><span class="rb-tag rb-tag-community"><i></i>Community rail</span></div><h3 class="t-h3">Open to anyone</h3><p class="body">Anyone can open a rail on any match. The Resolver isn't checked, and the rail says so up front.</p></div>
+<div class="card"><div class="tagrow"><span class="rb-tag"><i></i>Void fallback</span></div><h3 class="t-h3">If the Resolver goes quiet</h3><p class="body">After the grace period, anyone can void the rail on-chain, and every stake goes back to its owner.</p></div>
+</div>
+</div>
+</section>
+<section class="sec" id="halls" aria-labelledby="halls-h">
+<div class="frame">
+<div class="head">
+<h2 class="t-h1" id="halls-h">Every hall. Every race.</h2>
+<p class="body">If two players race to a number of frames, it can be a rail. Pub 8-ball, a snooker final, a 10-ball money match on a stream.</p>
+</div>
+<ul class="halls">
+<li class="hall"><div class="pb"><img src="img/hall-blackball.webp" alt="A player lines up the cue ball on a green table" width="520" height="520" loading="lazy" decoding="async"></div><h3 class="t-h3">8-ball and Blackball</h3><p class="small">Lagos · Kampala · London</p></li>
+<li class="hall"><div class="pb"><img src="img/hall-snooker.webp" alt="A player stretches low over a snooker table" width="520" height="520" loading="lazy" decoding="async" style="object-position:70% 40%"></div><h3 class="t-h3">Snooker</h3><p class="small">Sheffield · Lahore · Shanghai</p></li>
+<li class="hall"><div class="pb"><img src="img/hall-nineball.webp" alt="A player waits at the table under warm orange light" width="520" height="520" loading="lazy" decoding="async"></div><h3 class="t-h3">9-ball and 10-ball</h3><p class="small">Manila · Hanoi · Louisville</p></li>
+<li class="hall"><div class="pb pb-words">Heyball, one-pocket, bank pool, 3-cushion, sinuca</div><h3 class="t-h3">And the rest</h3><p class="small">Any race to N · any best of N</p></li>
+</ul>
+</div>
+</section>
+<section class="sec" id="safety" aria-labelledby="safety-h">
+<div class="frame">
+<div class="head">
+<h2 class="t-h1" id="safety-h">The risks, printed first.</h2>
+<p class="body">RailBird is new, experimental software. Here's what that means before you stake anything.</p>
+</div>
+<ul class="risks">
+<li class="risk-i"><span class="ball ball-open"><span>1</span></span><h3 class="t-h3">Practice is free</h3><p class="body">Practice Mode runs on play money. Learn every step without spending a cent.</p></li>
+<li class="risk-i"><span class="ball ball-open"><span>2</span></span><h3 class="t-h3">Live is small and unaudited</h3><p class="body">Live Mode uses real USDC with capped stakes. The contracts are unaudited, so only stake what you'd be fine losing.</p></li>
+<li class="risk-i"><span class="ball ball-open"><span>3</span></span><h3 class="t-h3">There's no house</h3><p class="body">RailBird never takes the other side. Stakes sit in escrow on Solana until the Resolver settles.</p></li>
+<li class="risk-i"><span class="ball ball-open"><span>4</span></span><h3 class="t-h3">18+ only</h3><p class="body">Live Mode is for adults where it's legal. Check your local laws before you use it.</p></li>
+</ul>
+</div>
+</section>
+<section class="sec band" id="post" aria-labelledby="post-h">
+<div class="frame">
+<div class="post-grid">
+<div class="post-copy">
+<span class="rb-tag"><i></i>Coming soon</span>
+<h2 class="t-h1" id="post-h">Make the post.</h2>
+<p class="body">Every rail becomes a post for X, Instagram and WhatsApp: the price, the score and the mode, in the RailBird look. One link for the group chat, one QR code for the stream.</p>
+<a class="rb-btn rb-btn-secondary rb-btn-lg" href="#start" data-link="x">Follow for the launch</a>
+</div>
+<div class="posters">
+<img src="img/post-ball.webp" alt="Post: a big ink ball with tonight's price" width="540" height="675" loading="lazy" decoding="async">
+<img src="img/post-rack.webp" alt="Post: tonight's matches as a rack of balls" width="540" height="675" loading="lazy" decoding="async">
+<img src="img/post-rail.webp" alt="Post: a ring of watchers around the headline" width="540" height="675" loading="lazy" decoding="async">
+</div>
+</div>
+</div>
+</section>
+<section class="sec close" id="start" aria-labelledby="start-h">
+<div class="frame">
+<div class="close-grid">
+<div class="close-copy">
+<h2 class="t-display" id="start-h">Pick a match.<br>Call your shot.</h2>
+<p class="lead">Practice Mode is free. Chalk up and back your first side tonight.</p>
+<div class="ctas">
+<a class="rb-btn rb-btn-primary rb-btn-lg rb-btn-arrow" href="#start" data-link="app">Try Practice Mode <span class="rb-btn-ball" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="rb-btn rb-btn-quiet rb-btn-lg" href="#start" data-link="x">Follow on X</a>
+</div>
+</div>
+<div class="pb"><img src="img/hall-rail.webp" alt="A player lines up a shot in black and white" width="520" height="520" loading="lazy" decoding="async"></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="frame">
+<div class="foot-top">
+<p class="t-h3">Watch from the rail.<br>Trade every frame.</p>
+<ul>
+<li><a href="#how">How it works</a></li>
+<li><a href="#safety">Safety</a></li>
+<li><a href="#start" data-link="x">X</a></li>
+<li><a href="#start" data-link="github">GitHub</a></li>
+</ul>
+</div>
+<p class="small legal">Experimental, unaudited software. Practice Mode uses play money. Live Mode uses real USDC on Solana. RailBird is not a sportsbook and gives no financial or legal advice. 18+ only. Check your local laws before you use Live Mode. Photos from Unsplash.</p>
+<p class="small">© 2026 RailBird</p>
+<svg class="bigmark" viewBox="0 0 412.51 78" aria-hidden="true"><use href="#lockup"/></svg>
+</div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+/* Links: paste the real URLs here when they're live. Empty means "coming soon". */
+var LINKS={app:"",x:"",github:""};
+var SOON={app:"Practice Mode opens soon.",x:"Our X account goes live soon.",github:"The code goes public soon."};
+(function(){var t=document.querySelector(".toast"),h;
+function toast(m){t.textContent=m;t.classList.add("on");clearTimeout(h);h=setTimeout(function(){t.classList.remove("on")},2600)}
+document.querySelectorAll("[data-link]").forEach(function(a){var k=a.getAttribute("data-link"),u=LINKS[k];
+if(u){a.href=u;if(/^https?:/.test(u)){a.target="_blank";a.rel="noopener"}}
+else a.addEventListener("click",function(e){e.preventDefault();toast(SOON[k])})})})();
+</script>
+</body>
+</html>
