@@ -1,6 +1,6 @@
 # RailBird landing page
 
-One static page. No framework and no build step. The page itself is about 75 KB (about 22 KB gzipped). Fonts are self-hosted, photos load lazily, and the video loads only once you scroll.
+One static page. No framework and no build step. The page itself is about 96 KB (about 28 KB gzipped). Fonts are self-hosted, photos load lazily, and the video loads only once you scroll.
 
 ## See it on your Mac
 
@@ -31,7 +31,7 @@ npx vercel --prod   # when you're happy: gives you the live URL
 
 - `index.html`: the whole page, with its CSS and the small script inline.
 - `fonts/`: Geist (variable) and Geist Mono 500.
-- `img/`: a hall photo, the video poster and social post previews (WebP).
+- `img/`: snapshots from the hall, the video poster and social post previews (WebP).
 - `video/`: the montage for "Hundreds of millions play", in two sizes (MP4).
 - `og.png`, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`.
 - `vercel.json`: long caching for fonts, images and video.
