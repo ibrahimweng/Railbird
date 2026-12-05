@@ -22,4 +22,4 @@ Free to use under the Unsplash License. Credit is not required, but here it is.
 
 ## Fonts
 
-Geist and Geist Mono (SIL Open Font License), Caveat (SIL Open Font License), self-hosted from Google Fonts.
+Geist and Geist Mono (SIL Open Font License), self-hosted from Google Fonts.
