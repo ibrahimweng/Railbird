@@ -7,11 +7,9 @@ Free to use under the Unsplash License. Credit is not required, but here it is.
 | File | Photographer | Source |
 | --- | --- | --- |
 | img/post-photo.webp (the photo in the poster) | Artem Balashevsky | https://unsplash.com/photos/obIwSWhDBWg |
-| img/snap-crew.webp | Tomoki Iwata | https://unsplash.com/photos/0d9fMVwJeFg |
 | img/snap-pair.webp | Ansspvt Titan | https://unsplash.com/photos/oY0dwQiHZAw |
 | img/snap-laugh.webp | Maksim Zhashkevych | https://unsplash.com/photos/ggcnC02Mn1E |
 | img/snap-cheer.webp | Tom Caillarec | https://unsplash.com/photos/l4gVROGsOtg |
-| img/snap-react.webp | Scurra 7 | https://unsplash.com/photos/Yzt8Jx91AgE |
 | img/snap-shades.webp | Laszlo Barta | https://unsplash.com/photos/pYEC5jxvGJg |
 
 ## Video

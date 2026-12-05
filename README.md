@@ -1,6 +1,6 @@
 # RailBird landing page
 
-One static page. No framework and no build step. The page itself is about 96 KB (about 28 KB gzipped). Fonts are self-hosted, photos load lazily, and the video loads only once you scroll.
+One static page. No framework and no build step. The page itself is about 102 KB (about 30 KB gzipped). Fonts are self-hosted, photos load lazily, and the video loads only once you scroll.
 
 ## See it on your Mac
 
