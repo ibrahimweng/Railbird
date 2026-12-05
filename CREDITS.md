@@ -11,6 +11,10 @@ Free to use under the Unsplash License. Credit is not required, but here it is.
 | img/snap-laugh.webp | Maksim Zhashkevych | https://unsplash.com/photos/ggcnC02Mn1E |
 | img/snap-cheer.webp | Tom Caillarec | https://unsplash.com/photos/l4gVROGsOtg |
 | img/snap-shades.webp | Laszlo Barta | https://unsplash.com/photos/pYEC5jxvGJg |
+| img/chalk-shot.webp (Chalkboard) | Tom Caillarec | https://unsplash.com/photos/l4gVROGsOtg |
+| img/chalk-shades.webp (Chalkboard) | Laszlo Barta | https://unsplash.com/photos/pYEC5jxvGJg |
+| img/chalk-pair.webp (Chalkboard) | Ansspvt Titan | https://unsplash.com/photos/oY0dwQiHZAw |
+| img/chalk-laugh.webp (Chalkboard) | Maksim Zhashkevych | https://unsplash.com/photos/ggcnC02Mn1E |
 
 ## Video
 
@@ -26,4 +30,4 @@ Free to use under the Unsplash License. Credit is not required, but here it is.
 
 ## Fonts
 
-Geist and Geist Mono (SIL Open Font License), self-hosted from Google Fonts.
+Geist and Geist Mono (SIL Open Font License), self-hosted from Google Fonts. The `-ext` files are the latin-ext subsets.

@@ -25,7 +25,7 @@
 <header class="nav">
 <div class="nav-in">
 <a class="logo" href="#top" aria-label="RailBird home"><svg viewBox="0 0 412.51 78" role="img" aria-label="RailBird"><use href="#lockup"/></svg></a>
-<a class="rb-btn rb-btn-secondary rb-btn-md" href="#start" data-link="app"><span>Open <span class="nav-the">the </span>app</span></a>
+<a class="rb-btn rb-btn-secondary rb-btn-md" href="#start" data-link="demo"><span>Open <span class="nav-the">the </span>app</span></a>
 </div>
 </header>
 <nav class="toc" aria-label="Sections"><div class="toc-slot"><a class="toc-tag" href="#scale" style="--i:0">The gap</a></div><div class="toc-slot"><a class="toc-tag" href="#how" style="--i:1">How it works</a></div><div class="toc-slot"><a class="toc-tag" href="#live" style="--i:2">Pricing</a></div><div class="toc-slot"><a class="toc-tag" href="#resolver" style="--i:3">Settlement</a></div><div class="toc-slot"><a class="toc-tag" href="#halls" style="--i:4">Halls</a></div><div class="toc-slot"><a class="toc-tag" href="#safety" style="--i:5">Safety</a></div><div class="toc-slot"><a class="toc-tag" href="#post" style="--i:6">Posts</a></div><div class="toc-slot"><a class="toc-tag" href="#start" style="--i:7">Start</a></div></nav>
@@ -36,7 +36,7 @@
 <h1 class="t-display">Call your shot<br>on-chain.</h1>
 <p class="lead">Live markets on pool and snooker matches. Back a player before the break, trade every frame, and settle on Solana.</p>
 <div class="ctas">
-<a class="rb-btn rb-btn-primary rb-btn-lg rb-btn-arrow" href="#start" data-link="app">Try Practice Mode <span class="rb-btn-ball" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="rb-btn rb-btn-primary rb-btn-lg rb-btn-arrow" href="#start" data-link="demo">Try Practice Mode <span class="rb-btn-ball" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 <a class="rb-btn rb-btn-secondary rb-btn-lg" href="#how">How a rail works</a>
 </div>
 <p class="small risk">Practice Mode is free play money. Live Mode uses real USDC with capped stakes, and the contracts are unaudited. 18+.</p>
@@ -197,7 +197,7 @@
 <h2 class="t-display" id="start-h"><span class="m">Pick a match.</span><br>Call your shot.</h2>
 <p class="lead">Practice Mode is free. Chalk up and back your first side tonight.</p>
 <div class="ctas">
-<a class="rb-btn rb-btn-primary rb-btn-lg rb-btn-arrow" href="#start" data-link="app">Try Practice Mode <span class="rb-btn-ball" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="rb-btn rb-btn-primary rb-btn-lg rb-btn-arrow" href="#start" data-link="demo">Try Practice Mode <span class="rb-btn-ball" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 <a class="rb-btn rb-btn-quiet rb-btn-lg" href="#start" data-link="x">Follow on X</a>
 </div>
 </div>
@@ -222,7 +222,7 @@
 <li><a href="#how">How it works</a></li>
 <li><a href="#safety">Safety</a></li>
 <li><a href="#start" data-link="x">X</a></li>
-<li><a href="#start" data-link="github">GitHub</a></li>
+<li><a href="#start" data-link="repo">GitHub</a></li>
 </ul>
 </div>
 <p class="small legal">Experimental, unaudited software. Practice Mode uses play money. Live Mode uses real USDC on Solana. RailBird is not a sportsbook and gives no financial or legal advice. 18+ only. Check your local laws before you use Live Mode. Photos from Unsplash. Video from Coverr and Mixkit.</p>
@@ -233,8 +233,8 @@
 <div class="toast" role="status" aria-live="polite"></div>
 <script>
 /* Links: paste the real URLs here when they're live. Empty means "coming soon". */
-var LINKS={app:"",x:"",github:""};
-var SOON={app:"Practice Mode opens soon.",x:"Our X account goes live soon.",github:"The code goes public soon."};
+var LINKS={demo:"",x:"",repo:""}; // e.g. demo "https://app.railbird.xyz", x "https://x.com/railbird_xyz", repo "https://github.com/you/railbird"
+var SOON={demo:"Practice Mode opens soon.",x:"Our X account goes live soon.",repo:"The code goes public soon."};
 (function(){var t=document.querySelector(".toast"),h;
 function toast(m){t.textContent=m;t.classList.add("on");clearTimeout(h);h=setTimeout(function(){t.classList.remove("on")},2600)}
 document.querySelectorAll("[data-link]").forEach(function(a){var k=a.getAttribute("data-link"),u=LINKS[k];
