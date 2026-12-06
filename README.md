@@ -11,7 +11,9 @@ Each folder has its own fonts, images and icons, so you can change one without t
 
 ## How it goes live
 
-Push to GitHub and Vercel deploys both. `vercel.json` copies `landing/` to the root of the site and `chalkboard/` to `/chalkboard/`. Nothing to set in Vercel.
+Push to GitHub and Vercel deploys both. There is no build step: Vercel serves the files as they are, and `vercel.json` sends `/` to `landing/` and leaves `/chalkboard/` as it is.
+
+In Vercel, under Settings → Build and Deployment, leave Root Directory empty and Build Command off. The site needs nothing else.
 
 Want Chalkboard on its own address later, like `chalk.yoursite.com`? In Vercel, add a new project from this same repo and set its Root Directory to `chalkboard`. Then point the two landing links at that address.
 
@@ -50,5 +52,5 @@ Open `/chalkboard/` on the site. Pick a design, write the lines, choose the size
 - `chalkboard/fonts/`: Geist and Geist Mono 500, plus the `-ext` files with accented letters (Ł, ğ, ş).
 - `chalkboard/img/`: the four hall photos `chalk-*` and their thumbnails (WebP).
 - `chalkboard/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`.
-- `vercel.json`: puts the two folders together on the site, and sets long caching for fonts, images and video.
+- `vercel.json`: serves `landing/` at `/` and `chalkboard/` at `/chalkboard/`, and sets long caching for fonts, images and video.
 - `CREDITS.md`: photo, video and font credits.
