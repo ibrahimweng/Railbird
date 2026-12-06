@@ -6,15 +6,15 @@
 <title>Chalkboard · RailBird</title>
 <meta name="description" content="Make a RailBird post for X in a minute. Pick a design, write it, see it in the timeline, post it.">
 <meta name="theme-color" content="#fafaf7">
-<meta name="robots" content="noindex">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
-<link rel="preload" href="../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/geist-mono-500.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:Geist;src:url(../fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Geist;src:url(../fonts/geist-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Geist Mono";src:url(../fonts/geist-mono-500.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:"Geist Mono";src:url(../fonts/geist-mono-500-ext.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Geist;src:url(fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Geist;src:url(fonts/geist-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-500.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-500-ext.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
 :root{--x-bg:#fff;--x-ink:#0f1419;--x-gray:#536471;--x-line:#eff3f4;--x-edge:#cfd9de;--x-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--cue:#fafaf7;--cue-raised:#f1f0eb;--line:#e2e1db;--edge:#85847d;--ink:#121211;--ink-2:#4a4944;--ink-3:#686761;--on-ink:#fafaf7;--down:#b42b20;--shadow-pop:0 18px 44px -18px rgba(18,18,17,.32);--ease:cubic-bezier(.2,0,0,1);--sans:Geist,"Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;color-scheme:light}
 @media (prefers-color-scheme:dark){:root{--x-bg:#000;--x-ink:#e7e9ea;--x-gray:#71767b;--x-line:#2f3336;--x-edge:#2f3336;--cue:#111110;--cue-raised:#1b1b19;--line:#2c2c29;--edge:#6e6d67;--ink:#f4f3ee;--ink-2:#bebdb6;--ink-3:#9b9a93;--on-ink:#111110;--down:#ff7f70;--shadow-pop:0 18px 44px -18px rgba(0,0,0,.7);color-scheme:dark}}
 *{box-sizing:border-box}
@@ -1505,10 +1505,10 @@ select.in{appearance:none;-webkit-appearance:none;padding-right:40px;background-
   TPL.forEach(function (t) { byId[t.id] = t; });
   var KEY = 'rb-chalkboard-1';
   var PHOTOS = [
-    { src: '../img/chalk-shot.webp', th: '../img/chalk-shot-t.webp', alt: 'A player bent over a shot' },
-    { src: '../img/chalk-shades.webp', th: '../img/chalk-shades-t.webp', alt: 'Three players at the table, one in sunglasses' },
-    { src: '../img/chalk-pair.webp', th: '../img/chalk-pair-t.webp', alt: 'Two players lining up a shot together' },
-    { src: '../img/chalk-laugh.webp', th: '../img/chalk-laugh-t.webp', alt: 'Two friends laughing by the table' }
+    { src: 'img/chalk-shot.webp', th: 'img/chalk-shot-t.webp', alt: 'A player bent over a shot' },
+    { src: 'img/chalk-shades.webp', th: 'img/chalk-shades-t.webp', alt: 'Three players at the table, one in sunglasses' },
+    { src: 'img/chalk-pair.webp', th: 'img/chalk-pair-t.webp', alt: 'Two players lining up a shot together' },
+    { src: 'img/chalk-laugh.webp', th: 'img/chalk-laugh-t.webp', alt: 'Two friends laughing by the table' }
   ];
   var START_PHOTO = { night: 0, player: 1 };
   var FORMAT_LABEL = { portrait: 'Tall', square: 'Square', wide: 'Wide', article: 'Article cover', header: 'X header', avatar: 'Profile picture' };
